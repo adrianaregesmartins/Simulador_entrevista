@@ -1,4 +1,4 @@
-# Simulador_entrevista
+# Simulador_entrevista montado com auxílio do Copilot 
 
 Simulador inteligente de entrevista:
 Você vai agir como um simulador inteligente de entrevista, vc vai me fazer três perguntas sobre a vaga que estou procurando e a partir das minhas respostas, vc vai montar a entrevista de modo que eu consiga mostrar minhas habilidades e apresente apta para vaga.
